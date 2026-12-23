@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /assets/
+Disallow: /css/
+Disallow: /js/
+
+Sitemap: https://kuiyr.de/sitemap.xml
+Sitemap: https://kuiyr.de/baidusitemap.xml

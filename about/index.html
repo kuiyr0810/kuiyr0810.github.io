@@ -1,0 +1,727 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><!-- hexo injector head_begin start --><meta name="google-adsense-account" content="ca-pub-6063661802744287"><!-- hexo injector head_begin end --><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>关于 | Sunshine's blog</title><meta name="author" content="Sunshine."><meta name="copyright" content="Sunshine."><meta name="keywords" content="技术博客,Hexo,Linux,算法,Cloudflare,建站,个人博客,Sunshine"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="#sf-about{   --sf-bg:#050a14;   --sf-panel:rgba(9,20,36,.82);   --sf-line:rgba(77,227,255,.28);   --sf-cyan:#4de3ff;   --sf-mag:#ff4d9d;   --sf-amber:#ffc24d;   --sf-green:#3fd68f;   --sf-text:#d7e8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="关于">
+<meta property="og:url" content="https://kuiyr.de/about/">
+<meta property="og:site_name" content="Sunshine&#39;s blog">
+<meta property="og:description" content="#sf-about{   --sf-bg:#050a14;   --sf-panel:rgba(9,20,36,.82);   --sf-line:rgba(77,227,255,.28);   --sf-cyan:#4de3ff;   --sf-mag:#ff4d9d;   --sf-amber:#ffc24d;   --sf-green:#3fd68f;   --sf-text:#d7e8">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://kuiyr.de/img/avatar.webp">
+<meta property="article:published_time" content="2025-06-02T00:26:11.000Z">
+<meta property="article:modified_time" content="2026-12-15T02:27:00.000Z">
+<meta property="article:author" content="Sunshine.">
+<meta property="article:tag" content="技术博客,Hexo,Linux,算法,Cloudflare,建站,个人博客,Sunshine">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://kuiyr.de/img/avatar.webp"><script type="application/ld+json"></script><link rel="shortcut icon" href="/img/favicon.webp"><link rel="canonical" href="https://kuiyr.de/about/"><link rel="preconnect" href="//unpkg.com"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><meta/><meta/><meta/><meta/><meta/><meta/><meta/><meta/><meta/><meta/><meta/><meta/><meta/><meta/><meta/><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="https://unpkg.com/@fortawesome/fontawesome-free/css/all.min.css"><link rel="stylesheet" href="https://unpkg.com/node-snackbar/dist/snackbar.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://unpkg.com/@fancyapps/ui/dist/fancybox/fancybox.css" media="print" onload="this.media='all'"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        if (!ttl) return
+        const expiry = Date.now() + ttl * 86400000
+        localStorage.setItem(key, JSON.stringify({ value, expiry }))
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return undefined
+        const { value, expiry } = JSON.parse(itemStr)
+        if (Date.now() > expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return value
+      }
+    }
+
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => new Promise((resolve, reject) => {
+        const script = document.createElement('script')
+        script.src = url
+        script.async = true
+        Object.entries(attr).forEach(([key, val]) => script.setAttribute(key, val))
+        script.onload = script.onreadystatechange = () => {
+          if (!script.readyState || /loaded|complete/.test(script.readyState)) resolve()
+        }
+        script.onerror = reject
+        document.head.appendChild(script)
+      }),
+      getCSS: (url, id) => new Promise((resolve, reject) => {
+        const link = document.createElement('link')
+        link.rel = 'stylesheet'
+        link.href = url
+        if (id) link.id = id
+        link.onload = link.onreadystatechange = () => {
+          if (!link.readyState || /loaded|complete/.test(link.readyState)) resolve()
+        }
+        link.onerror = reject
+        document.head.appendChild(link)
+      }),
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!false && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const activateDarkMode = () => {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: {"appId":"VWBUIDVBKY","apiKey":"690e8b0a9173057be79b6bb354bd964a","indexName":"hexo","hitsPerPage":6,"languages":{"input_placeholder":"搜索文章","hits_empty":"未找到符合您查询的内容：${query}","hits_stats":"找到 ${hits} 条结果，耗时 ${time} 毫秒"}},
+  localSearch: undefined,
+  translate: {"defaultEncoding":2,"translateDelay":0,"msgToTraditionalChinese":"繁","msgToSimplifiedChinese":"简"},
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":true,"highlightMacStyle":false},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: {"limitCount":50,"languages":{"author":"作者: Sunshine.","link":"链接: ","source":"来源: Sunshine's blog","info":"著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。"}},
+  lightbox: 'fancybox',
+  Snackbar: {"chs_to_cht":"已切换为繁体中文","cht_to_chs":"已切换为简体中文","day_to_night":"已切换为深色模式","night_to_day":"已切换为浅色模式","bgLight":"#49b1f5","bgDark":"#1f1f1f","position":"bottom-center"},
+  infinitegrid: {
+    js: 'https://unpkg.com/@egjs/infinitegrid/dist/infinitegrid.min.js',
+    buttonText: '加载更多'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: true,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: true,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '关于',
+  isHighlightShrink: true,
+  isToc: false,
+  pageType: 'page'
+}</script><link rel="stylesheet" href="/css/custom.css" ><script src="https://fastly.jsdelivr.net/gh/kuiyr0810/qexo-talks@main/suns/dl.min.js"></script><script src="https://fastly.jsdelivr.net/gh/kuiyr0810/qexo-talks@main/suns/snow.min.js"></script><!-- hexo injector head_end start --><meta name="google-site-verification" content="_V7Z8AaFEqtqtX5U0w5Eurq_p2Gkd3ZGu2IJuAI0dzU" /><!-- hexo injector head_end end --><meta name="generator" content="Hexo 8.1.2"><link rel="alternate" href="/atom.xml" title="Sunshine's blog" type="application/atom+xml">
+</head><body><div id="web_bg" style="background-image: url(https://img.5200810.xyz/file/api/1738664357765_001632-1720973792179d.jpg);"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/avatar.webp" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">28</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">15</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">7</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fa fa-graduation-cap"></i><span> 博文</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/categories/"><i class="fa-fw fa fa-archive"></i><span> 分类</span></a></li><li><a class="site-page child" href="/tags/"><i class="fa-fw fa fa-tags"></i><span> 标签</span></a></li><li><a class="site-page child" href="/archives/"><i class="fa-fw fa fa-folder-open"></i><span> 归档</span></a></li></ul></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fa fa-heartbeat"></i><span> 空间</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/music/"><i class="fa-fw fas fa-music"></i><span> 音乐</span></a></li><li><a class="site-page child" href="/gallery/"><i class="fa-fw fas fa-images"></i><span> 照片</span></a></li><li><a class="site-page child" href="/movies/"><i class="fa-fw fas fa-video"></i><span> 电影</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/links/"><i class="fa-fw fa-solid fa-user-group"></i><span> 链接</span></a></div><div class="menus_item"><a class="site-page" href="/talks/"><i class="fa-fw fa-solid fa-comment"></i><span> 说说</span></a></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fa-solid fa-location-arrow"></i><span> 导航</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/status/"><i class="fa-fw fa-brands fa-battle-net"></i><span> 服务状态</span></a></li><li><a class="site-page child" href="/daily/"><i class="fa-fw fa-solid fa-fire"></i><span> 每日热榜</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fa-solid fa-pager"></i><span> 关于</span></a></div></div></div></div><div class="page type-about" id="body-wrap"><header class="not-home-page" id="page-header" style="background-image: url(https://wp.upx8.com/api.php?content=风景);"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><img class="site-icon" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/favicon.webp" alt="Logo"><span class="site-name">Sunshine's blog</span></a></span><div id="menus"><div id="search-button"><span class="site-page social-icon search"><i class="fas fa-search fa-fw"></i><span> 搜索</span></span></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fa fa-graduation-cap"></i><span> 博文</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/categories/"><i class="fa-fw fa fa-archive"></i><span> 分类</span></a></li><li><a class="site-page child" href="/tags/"><i class="fa-fw fa fa-tags"></i><span> 标签</span></a></li><li><a class="site-page child" href="/archives/"><i class="fa-fw fa fa-folder-open"></i><span> 归档</span></a></li></ul></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fa fa-heartbeat"></i><span> 空间</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/music/"><i class="fa-fw fas fa-music"></i><span> 音乐</span></a></li><li><a class="site-page child" href="/gallery/"><i class="fa-fw fas fa-images"></i><span> 照片</span></a></li><li><a class="site-page child" href="/movies/"><i class="fa-fw fas fa-video"></i><span> 电影</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/links/"><i class="fa-fw fa-solid fa-user-group"></i><span> 链接</span></a></div><div class="menus_item"><a class="site-page" href="/talks/"><i class="fa-fw fa-solid fa-comment"></i><span> 说说</span></a></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fa-solid fa-location-arrow"></i><span> 导航</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/status/"><i class="fa-fw fa-brands fa-battle-net"></i><span> 服务状态</span></a></li><li><a class="site-page child" href="/daily/"><i class="fa-fw fa-solid fa-fire"></i><span> 每日热榜</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fa-solid fa-pager"></i><span> 关于</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="page-site-info"><h1 id="site-title">关于</h1></div></header><main class="layout hide-aside" id="content-inner"><div id="page"><div class="container" id="article-container">
+<style>
+#sf-about{
+  --sf-bg:#050a14;
+  --sf-panel:rgba(9,20,36,.82);
+  --sf-line:rgba(77,227,255,.28);
+  --sf-cyan:#4de3ff;
+  --sf-mag:#ff4d9d;
+  --sf-amber:#ffc24d;
+  --sf-green:#3fd68f;
+  --sf-text:#d7e8ff;
+  --sf-dim:#7f9cc0;
+  position:relative;
+  border-radius:16px;
+  overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 15% -10%, rgba(77,227,255,.16), transparent 60%),
+    radial-gradient(900px 400px at 110% 10%, rgba(255,77,157,.12), transparent 60%),
+    var(--sf-bg);
+  border:1px solid var(--sf-line);
+  box-shadow:0 0 40px rgba(77,227,255,.08) inset, 0 10px 40px rgba(0,0,0,.35);
+  color:var(--sf-text);
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"JetBrains Mono","Microsoft YaHei",monospace;
+  font-size:14.5px;
+  line-height:1.7;
+  text-align:left;
+}
+#sf-about *{box-sizing:border-box;}
+#sf-about::before{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:1;
+  background-image:
+    linear-gradient(rgba(77,227,255,.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(77,227,255,.06) 1px, transparent 1px);
+  background-size:36px 36px;
+  -webkit-mask-image:radial-gradient(circle at 50% 0%, #000 0%, transparent 78%);
+  mask-image:radial-gradient(circle at 50% 0%, #000 0%, transparent 78%);
+}
+#sf-about::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:6;
+  background:repeating-linear-gradient(180deg, rgba(255,255,255,.025) 0 1px, transparent 1px 3px);
+  mix-blend-mode:overlay;opacity:.55;
+}
+#sf-about .sf-hero{position:relative;overflow:hidden;padding:54px 26px 38px;text-align:center;}
+#sf-about #sf-stars{position:absolute;inset:0;width:100%;height:100%;z-index:0;opacity:.9;}
+#sf-about .sf-hero-inner{position:relative;z-index:2;}
+#sf-about .sf-badge{
+  display:inline-block;font-size:11.5px;letter-spacing:.14em;color:var(--sf-cyan);
+  border:1px solid var(--sf-line);padding:4px 12px;border-radius:999px;background:rgba(77,227,255,.06);
+}
+#sf-about .sf-glitch{
+  position:relative;margin:12px 0 4px;padding:0;border:0;
+  font-size:clamp(34px,6vw,58px);font-weight:800;line-height:1.1;letter-spacing:.18em;
+  color:#eaf7ff;text-shadow:0 0 18px rgba(77,227,255,.65), 0 0 48px rgba(77,227,255,.25);
+}
+#sf-about .sf-glitch::before,#sf-about .sf-glitch::after{
+  content:attr(data-text);position:absolute;left:0;right:0;top:0;pointer-events:none;
+}
+#sf-about .sf-glitch::before{color:var(--sf-mag);opacity:.7;transform:translate(2px,-1px);clip-path:inset(0 0 62% 0);animation:sfGlitchA 4.2s infinite steps(1);}
+#sf-about .sf-glitch::after{color:var(--sf-cyan);opacity:.7;transform:translate(-2px,1px);clip-path:inset(58% 0 0 0);animation:sfGlitchB 3.4s infinite steps(1);}
+@keyframes sfGlitchA{
+  0%,90%,100%{transform:translate(2px,-1px);opacity:.6;}
+  91%{transform:translate(-5px,1px);opacity:.95;}
+  94%{transform:translate(4px,-2px);opacity:.85;}
+  97%{transform:translate(-2px,2px);opacity:.7;}
+}
+@keyframes sfGlitchB{
+  0%,88%,100%{transform:translate(-2px,1px);opacity:.6;}
+  89%{transform:translate(5px,-1px);opacity:.95;}
+  93%{transform:translate(-4px,2px);opacity:.8;}
+  96%{transform:translate(3px,1px);opacity:.65;}
+}
+#sf-about .sf-typed{margin-top:14px;min-height:24px;font-size:14px;color:var(--sf-dim);}
+#sf-about .sf-prompt{color:var(--sf-green);}
+#sf-about #sf-typed-text{color:#cfefff;}
+#sf-about .sf-caret{
+  display:inline-block;width:8px;height:15px;margin-left:4px;vertical-align:-2px;
+  background:var(--sf-cyan);animation:sfBlink 1s steps(1) infinite;
+}
+@keyframes sfBlink{50%{opacity:0;}}
+#sf-about .sf-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;max-width:760px;margin:26px auto 0;}
+#sf-about .sf-stat{border:1px solid var(--sf-line);background:var(--sf-panel);border-radius:10px;padding:12px 8px;}
+#sf-about .sf-stat b{
+  display:block;font-size:22px;line-height:1.3;color:#fff;font-variant-numeric:tabular-nums;
+  text-shadow:0 0 12px rgba(77,227,255,.5);
+}
+#sf-about .sf-stat span{display:block;font-size:12px;color:var(--sf-dim);letter-spacing:.06em;}
+#sf-about .sf-sec{position:relative;z-index:2;padding:6px 26px 30px;}
+#sf-about .sf-sec-title{
+  display:flex;align-items:center;gap:10px;margin:0 0 16px;
+  font-size:12.5px;letter-spacing:.16em;color:var(--sf-cyan);
+}
+#sf-about .sf-sec-title::before{
+  content:"";width:8px;height:8px;background:var(--sf-cyan);
+  box-shadow:0 0 10px var(--sf-cyan);transform:rotate(45deg);flex:none;
+}
+#sf-about .sf-sec-title::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--sf-line),transparent);}
+#sf-about .sf-boot{
+  border:1px solid var(--sf-line);background:rgba(4,10,20,.85);border-radius:12px;
+  padding:16px 18px;font-size:13.5px;line-height:1.95;overflow:auto;
+}
+#sf-about .sf-boot div{white-space:pre-wrap;word-break:break-word;}
+#sf-about .sf-ok{color:var(--sf-green);}
+#sf-about .sf-info{color:var(--sf-cyan);}
+#sf-about .sf-warn{color:var(--sf-amber);}
+#sf-about .sf-dim{color:var(--sf-dim);}
+#sf-about .sf-grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;}
+#sf-about .sf-card{
+  position:relative;border:1px solid var(--sf-line);background:var(--sf-panel);
+  border-radius:12px;padding:18px 20px;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);
+}
+#sf-about .sf-card::before{
+  content:"";position:absolute;top:-1px;left:18px;width:54px;height:2px;
+  background:var(--sf-cyan);box-shadow:0 0 12px var(--sf-cyan);
+}
+#sf-about .sf-pos{border-color:rgba(63,214,143,.32);}
+#sf-about .sf-pos::before{background:var(--sf-green);box-shadow:0 0 12px var(--sf-green);}
+#sf-about .sf-neg{border-color:rgba(255,77,157,.34);}
+#sf-about .sf-neg::before{background:var(--sf-mag);box-shadow:0 0 12px var(--sf-mag);}
+#sf-about .sf-card-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:8px;font-size:13px;letter-spacing:.12em;}
+#sf-about .sf-pos .sf-card-head{color:var(--sf-green);}
+#sf-about .sf-neg .sf-card-head{color:var(--sf-mag);}
+#sf-about .sf-card-head em{font-style:normal;font-size:11px;color:var(--sf-dim);letter-spacing:.06em;}
+#sf-about .sf-trait{padding:10px 0;border-bottom:1px dashed rgba(127,156,192,.2);}
+#sf-about .sf-trait:last-child{border-bottom:0;padding-bottom:0;}
+#sf-about .sf-trait b{display:block;margin-bottom:2px;font-size:14.5px;color:#eaf6ff;}
+#sf-about .sf-trait p{margin:0;font-size:13px;line-height:1.7;color:var(--sf-dim);}
+#sf-about .sf-ev{
+  display:inline-block;margin-top:6px;padding:1px 8px;border-radius:4px;font-size:11.5px;
+  color:#9fc2e6;border:1px solid rgba(127,156,192,.28);background:rgba(127,156,192,.08);
+}
+#sf-about .sf-term{
+  display:flex;flex-direction:column;overflow:hidden;border-radius:12px;
+  border:1px solid var(--sf-line);background:rgba(3,8,16,.92);
+}
+#sf-about .sf-term-bar{
+  display:flex;align-items:center;gap:6px;padding:8px 12px;font-size:12px;color:var(--sf-dim);
+  background:rgba(77,227,255,.06);border-bottom:1px solid var(--sf-line);
+}
+#sf-about .sf-term-bar i{display:inline-block;width:9px;height:9px;border-radius:50%;background:#ff5f57;}
+#sf-about .sf-term-bar i:nth-child(2){background:#febc2e;}
+#sf-about .sf-term-bar i:nth-child(3){background:#28c840;}
+#sf-about .sf-term-bar em{margin-left:8px;font-style:normal;letter-spacing:.08em;}
+#sf-about .sf-term-out{padding:14px 16px;height:236px;overflow:auto;font-size:13px;line-height:1.8;}
+#sf-about .sf-term-out .ln{margin:0 0 2px;white-space:pre-wrap;word-break:break-word;}
+#sf-about .sf-term-out .u{color:var(--sf-cyan);}
+#sf-about .sf-term-out .r{color:#d7e8ff;}
+#sf-about .sf-term-out .e{color:var(--sf-mag);}
+#sf-about .sf-term-out .g{color:var(--sf-green);}
+#sf-about .sf-term-form{
+  display:flex;align-items:center;gap:8px;padding:10px 14px;
+  border-top:1px solid var(--sf-line);background:rgba(77,227,255,.03);
+}
+#sf-about .sf-term-ps{font-size:13px;color:var(--sf-green);white-space:nowrap;}
+#sf-about .sf-term-form input{
+  flex:1;min-width:0;border:0;outline:0;background:transparent;color:#eaf6ff;
+  font:inherit;font-size:13px;
+}
+#sf-about .sf-chips{display:flex;flex-wrap:wrap;gap:8px;padding:0 14px 14px;}
+#sf-about .sf-chip{
+  cursor:pointer;font:inherit;font-size:12px;color:var(--sf-cyan);
+  background:rgba(77,227,255,.07);border:1px solid var(--sf-line);
+  border-radius:999px;padding:3px 12px;transition:all .2s;
+}
+#sf-about .sf-chip:hover{background:rgba(77,227,255,.18);box-shadow:0 0 12px rgba(77,227,255,.25);}
+#sf-about .sf-scan{display:flex;flex-direction:column;gap:12px;}
+#sf-about .sf-scan p{margin:0;font-size:13px;color:var(--sf-dim);}
+#sf-about .sf-btn{
+  align-self:flex-start;cursor:pointer;border:0;border-radius:8px;padding:9px 18px;
+  font:inherit;font-size:13px;font-weight:700;letter-spacing:.08em;color:#04121c;
+  background:linear-gradient(90deg,var(--sf-cyan),#7af0ff);
+  box-shadow:0 0 18px rgba(77,227,255,.35);transition:all .2s;
+}
+#sf-about .sf-btn:hover{transform:translateY(-1px);box-shadow:0 0 26px rgba(77,227,255,.55);}
+#sf-about .sf-btn:disabled{opacity:.6;cursor:wait;transform:none;}
+#sf-about .sf-meter{height:10px;border-radius:999px;overflow:hidden;background:rgba(127,156,192,.16);border:1px solid var(--sf-line);}
+#sf-about .sf-meter i{
+  display:block;width:0;height:100%;border-radius:999px;
+  background:linear-gradient(90deg,var(--sf-mag),var(--sf-amber),var(--sf-green));
+  box-shadow:0 0 14px rgba(63,214,143,.5);transition:width .9s cubic-bezier(.2,.8,.2,1);
+}
+#sf-about .sf-scan-res{min-height:44px;font-size:13px;color:#cfe6ff;}
+#sf-about .sf-scan-res b{color:var(--sf-amber);font-size:16px;}
+#sf-about .sf-links{display:flex;flex-wrap:wrap;gap:10px;}
+#sf-about .sf-link{
+  display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:10px;
+  border:1px solid var(--sf-line);background:rgba(9,20,36,.7);color:#cfe6ff;
+  font-size:13px;text-decoration:none;transition:all .2s;
+}
+#sf-about .sf-link:hover{color:#fff;border-color:var(--sf-cyan);box-shadow:0 0 16px rgba(77,227,255,.25);transform:translateY(-1px);}
+#sf-about .sf-link i{color:var(--sf-cyan);}
+#sf-about .sf-foot{font-size:12.5px;line-height:1.8;color:var(--sf-dim);}
+#sf-about .sf-foot a{color:var(--sf-cyan);text-decoration:none;}
+@media (max-width:820px){
+  #sf-about .sf-grid-2{grid-template-columns:1fr;}
+  #sf-about .sf-stats{grid-template-columns:repeat(2,minmax(0,1fr));}
+  #sf-about .sf-sec{padding:6px 16px 26px;}
+  #sf-about .sf-hero{padding:40px 16px 30px;}
+}
+@media (prefers-reduced-motion:reduce){
+  #sf-about .sf-glitch::before,#sf-about .sf-glitch::after,#sf-about .sf-caret{animation:none;}
+}
+</style>
+
+<div id="sf-about">
+  <div class="sf-hero">
+    <canvas id="sf-stars" aria-hidden="true"></canvas>
+    <div class="sf-hero-inner">
+      <div class="sf-badge">DOSSIER // ID: KUIYR-0810 // CLEARANCE: VISITOR</div>
+      <h1 class="sf-glitch" data-text="SUNSHINE">SUNSHINE</h1>
+      <div class="sf-typed"><span class="sf-prompt">&gt;</span> <span id="sf-typed-text"></span><span class="sf-caret"></span></div>
+      <div class="sf-stats">
+        <div class="sf-stat"><b>28</b><span>已归档文章</span></div>
+        <div class="sf-stat"><b>7</b><span>知识分区</span></div>
+        <div class="sf-stat"><b>2024</b><span>首次上线</span></div>
+        <div class="sf-stat"><b id="sf-days">--</b><span>持续运行(天)</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sf-sec">
+    <div class="sf-sec-title">01 // 人物档案 · PROFILE</div>
+    <div class="sf-boot">
+      <div><span class="sf-info">[BOOT]</span> 正在挂载身份模块 ... <span class="sf-ok">OK</span></div>
+      <div><span class="sf-info">[INFO]</span> 代号: Sunshine. ｜ 坐标: kuiyr.de ｜ 建站: 2024</div>
+      <div><span class="sf-info">[INFO]</span> 技能树: 算法 / Linux / Hexo / Cloudflare / Python</div>
+      <div><span class="sf-warn">[WARN]</span> 检测到高强度「免费资源」偏好，风险等级: 极高</div>
+      <div><span class="sf-warn">[WARN]</span> 检测到深夜活跃记录，作息模块疑似离线</div>
+      <div><span class="sf-info">[SCAN]</span> 已读取全部 28 篇文章，生成正反两份档案 ...</div>
+      <div><span class="sf-ok">[DONE]</span> 解密完成。请往下看 —— 别忘了去底部终端里敲个命令。</div>
+    </div>
+  </div>
+
+  <div class="sf-sec">
+    <div class="sf-sec-title">02 // 双面评估 · ASSESSMENT</div>
+    <div class="sf-grid-2">
+      <div class="sf-card sf-pos">
+        <div class="sf-card-head"><span>+ 正面档案 // POSITIVE</span><em>由文章自动生成</em></div>
+        <div class="sf-trait">
+          <b>算法筑基者</b>
+          <p>从《算法导论》啃起：二叉树、基本数据结构、排序算法、递归式解法，四篇笔记成体系。</p>
+          <span class="sf-ev">证据: 算法导论系列 ×4</span>
+        </div>
+        <div class="sf-trait">
+          <b>建站折腾工程师</b>
+          <p>Hexo + Butterfly + Qexo 全自动部署，GitHub Pages 自定义域名、Cloudflare Pages / Workers / for SaaS 一条龙。</p>
+          <span class="sf-ev">证据: Hexo优化 / Cloudflare 系列</span>
+        </div>
+        <div class="sf-trait">
+          <b>省钱艺术家</b>
+          <p>把「白嫖」做成技术活：免费域名、免费虚拟主机、免费 API、CentOS 镜像源逐篇整理，替后来者省下真金白银。</p>
+          <span class="sf-ev">证据: 免费域名 / 免费主机 / 免费 API</span>
+        </div>
+        <div class="sf-trait">
+          <b>运维实干派</b>
+          <p>Linux 基础笔记 + 高级教程（RHCE 实验），从 FTP 到系统配置，全部亲手跑过再落笔。</p>
+          <span class="sf-ev">证据: Linux 笔记 / Linux 高级教程</span>
+        </div>
+        <div class="sf-trait">
+          <b>网络加速控</b>
+          <p>EdgeOne 优选、CDN 加速、双向解析，为了网页快半秒，能折腾一整个下午。</p>
+          <span class="sf-ev">证据: EdgeOne优选 / 双向解析域名</span>
+        </div>
+        <div class="sf-trait">
+          <b>有温度的记录者</b>
+          <p>技术之外还有「私人の宇宙」：写遗憾，也写和好哥们互相养号的日常。</p>
+          <span class="sf-ev">证据: 私人の宇宙 ×2</span>
+        </div>
+      </div>
+
+      <div class="sf-card sf-neg">
+        <div class="sf-card-head"><span>− 负面档案 // NEGATIVE</span><em>仅供娱乐 · 请勿当真</em></div>
+        <div class="sf-trait">
+          <b>免费资源收集癖</b>
+          <p>域名、主机、API、镜像源，看到「免费」两个字就走不动道，收藏夹里全是羊毛。</p>
+          <span class="sf-ev">证据: 免费域名 / 免费主机 ×4 / 免费 API</span>
+        </div>
+        <div class="sf-trait">
+          <b>开坑不填协会会员</b>
+          <p>《建站初期免费虚拟主机》写到（四）就没了下文，下一期至今仍在路上。</p>
+          <span class="sf-ev">证据: 建站初期系列</span>
+        </div>
+        <div class="sf-trait">
+          <b>配置改百遍，文章写三行</b>
+          <p>博客美化、Qexo 说说美化能洋洋洒洒上万字，正经技术文却随缘月更。</p>
+          <span class="sf-ev">证据: Qexo说说美化 / 弹窗公告插件</span>
+        </div>
+        <div class="sf-trait">
+          <b>深夜更新选手</b>
+          <p>文章时间戳大量停在 22:50 前后：白天写代码，晚上写 bug。</p>
+          <span class="sf-ev">证据: 文章发布时间分布</span>
+        </div>
+        <div class="sf-trait">
+          <b>中二与 emo 的薛定谔态</b>
+          <p>上一秒在推导递归式，下一秒在问「所以，什么是遗憾呢？」。</p>
+          <span class="sf-ev">证据: 私人の宇宙</span>
+        </div>
+        <div class="sf-trait">
+          <b>考古式维护</b>
+          <p>2024 年的算法笔记，2026 年还在返修，更新日志比正文还勤快。</p>
+          <span class="sf-ev">证据: 算法导论系列更新记录</span>
+        </div>
+        <div class="sf-trait">
+          <b>拖延症晚期</b>
+          <p>写着写着就跑去折腾新主题、新插件、新域名，回头一看文章列表还是那 28 篇。</p>
+          <span class="sf-ev">证据: 全站文章总数</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sf-sec">
+    <div class="sf-sec-title">03 // 访客交互 · INTERACTIVE</div>
+    <div class="sf-grid-2">
+      <div class="sf-term">
+        <div class="sf-term-bar"><i></i><i></i><i></i><em>visitor@kuiyr.de — 交互终端</em></div>
+        <div class="sf-term-out" id="sf-term-out">
+          <p class="ln g">[SYSTEM] 交互终端已就绪，输入 help 查看可用指令。</p>
+        </div>
+        <form class="sf-term-form" id="sf-term-form" autocomplete="off">
+          <span class="sf-term-ps">visitor@kuiyr.de:~$</span>
+          <input id="sf-term-in" type="text" placeholder="输入指令，回车执行…" maxlength="60" aria-label="终端指令">
+        </form>
+        <div class="sf-chips">
+          <button type="button" class="sf-chip" data-cmd="help">help</button>
+          <button type="button" class="sf-chip" data-cmd="whoami">whoami</button>
+          <button type="button" class="sf-chip" data-cmd="ls">ls</button>
+          <button type="button" class="sf-chip" data-cmd="stat">stat</button>
+          <button type="button" class="sf-chip" data-cmd="cat profile">cat profile</button>
+          <button type="button" class="sf-chip" data-cmd="quote">quote</button>
+          <button type="button" class="sf-chip" data-cmd="roll">roll</button>
+          <button type="button" class="sf-chip" data-cmd="sudo">sudo</button>
+          <button type="button" class="sf-chip" data-cmd="secret">secret</button>
+        </div>
+      </div>
+
+      <div class="sf-card sf-scan">
+        <div class="sf-card-head"><span>好感度扫描仪</span><em>SCANNER</em></div>
+        <p>点击按钮，对博主进行一次随机精神鉴定。结果仅供娱乐，欢迎截图发评论区。</p>
+        <button type="button" class="sf-btn" id="sf-scan-btn">启动扫描</button>
+        <div class="sf-meter"><i id="sf-scan-bar"></i></div>
+        <div class="sf-scan-res" id="sf-scan-res">等待指令…</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sf-sec">
+    <div class="sf-sec-title">04 // 联络频道 · CONTACT</div>
+    <div class="sf-links">
+      <a class="sf-link" href="https://github.com/kuiyr0810" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+      <a class="sf-link" href="mailto:xds@gmail.com"><i class="fas fa-envelope"></i> 邮箱</a>
+      <a class="sf-link" href="weixin://15574816279"><i class="fab fa-weixin"></i> 微信</a>
+      <a class="sf-link" href="https://visitor.kuiyr.de/" target="_blank" rel="noopener"><i class="fas fa-globe"></i> 访客地球</a>
+      <a class="sf-link" href="/status/"><i class="fas fa-satellite-dish"></i> 站点状态</a>
+    </div>
+  </div>
+
+  <div class="sf-sec">
+    <div class="sf-foot">
+      本站所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a> 许可协议，转载请注明出处。<br>
+      本页人物档案由全部 28 篇文章自动生成，正面与负面评价仅供娱乐。
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  var root = document.getElementById('sf-about');
+  if (!root) return;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* 运行天数 */
+  var daysEl = document.getElementById('sf-days');
+  if (daysEl) {
+    var start = new Date(2024, 0, 1);
+    var days = Math.floor((Date.now() - start.getTime()) / 86400000);
+    daysEl.textContent = days > 0 ? String(days) : '0';
+  }
+
+  /* 副标题打字机 */
+  var phrases = [
+    '一名正在打怪升级的计算机学生',
+    '算法导论的读者 / 免费资源的猎人',
+    'Hexo 折腾工程师 / 深夜更新选手',
+    '欢迎来到 kuiyr.de 个人终端'
+  ];
+  var typedEl = document.getElementById('sf-typed-text');
+  if (typedEl) {
+    if (reduce) {
+      typedEl.textContent = phrases[0];
+    } else {
+      var pi = 0, ci = 0, del = false;
+      var tick = function () {
+        var cur = phrases[pi];
+        if (!del) {
+          ci++;
+          typedEl.textContent = cur.slice(0, ci);
+          if (ci >= cur.length) { del = true; return setTimeout(tick, 1600); }
+          return setTimeout(tick, 70);
+        }
+        ci--;
+        typedEl.textContent = cur.slice(0, ci);
+        if (ci <= 0) { del = false; pi = (pi + 1) % phrases.length; return setTimeout(tick, 320); }
+        setTimeout(tick, 32);
+      };
+      tick();
+    }
+  }
+
+  /* 星空背景 */
+  var cv = document.getElementById('sf-stars');
+  if (cv && cv.getContext) {
+    var ctx = cv.getContext('2d');
+    var stars = [], w = 0, h = 0, raf = null;
+    var resize = function () {
+      var r = cv.parentNode.getBoundingClientRect();
+      var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      w = r.width; h = r.height;
+      cv.width = Math.max(1, Math.floor(w * dpr));
+      cv.height = Math.max(1, Math.floor(h * dpr));
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      stars = [];
+      var n = Math.max(40, Math.min(110, Math.floor(w * h / 9000)));
+      for (var i = 0; i < n; i++) {
+        stars.push({
+          x: Math.random() * w, y: Math.random() * h,
+          r: Math.random() * 1.3 + 0.3, s: Math.random() * 0.35 + 0.08,
+          a: Math.random() * 0.6 + 0.25, p: Math.random() * Math.PI * 2
+        });
+      }
+    };
+    var draw = function (t) {
+      ctx.clearRect(0, 0, w, h);
+      for (var i = 0; i < stars.length; i++) {
+        var st = stars[i];
+        st.x -= st.s;
+        if (st.x < -2) st.x = w + 2;
+        var tw = 0.65 + 0.35 * Math.sin(t / 900 + st.p);
+        ctx.beginPath();
+        ctx.fillStyle = 'rgba(160,225,255,' + (st.a * tw).toFixed(3) + ')';
+        ctx.arc(st.x, st.y, st.r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      raf = requestAnimationFrame(draw);
+    };
+    resize();
+    window.addEventListener('resize', resize);
+    if (reduce) { draw(0); if (raf) cancelAnimationFrame(raf); }
+    else { raf = requestAnimationFrame(draw); }
+  }
+
+  /* 交互终端 */
+  var out = document.getElementById('sf-term-out');
+  var form = document.getElementById('sf-term-form');
+  var input = document.getElementById('sf-term-in');
+  var line = function (text, cls) {
+    if (!out) return;
+    var p = document.createElement('p');
+    p.className = 'ln ' + (cls || 'r');
+    p.textContent = text;
+    out.appendChild(p);
+    out.scrollTop = out.scrollHeight;
+  };
+  var quotes = [
+    '「往事总是在回忆时被赋予意义。」—— 本站副标题',
+    '「能白嫖绝不花钱，能免费绝不付费。」—— 建站三件套守则',
+    '「白天写代码，晚上写 bug。」—— 深夜更新选手',
+    '「所以，什么是遗憾呢？」—— 私人の宇宙',
+    '「打开快 0.5 秒，值得折腾一下午。」—— 网络加速控'
+  ];
+  var rolls = [
+    { t: '靠谱指数 92%：算法和运维都扎实，就是别让他碰免费资源。', c: 'g' },
+    { t: '中二指数 88%：嘴上说摆烂，身体却很诚实地在更新博客。', c: 'r' },
+    { t: '折腾指数 99%：配置改了一百遍，文章还是那 28 篇。', c: 'r' },
+    { t: '白嫖指数 100%：域名、主机、API，没有一样是花钱的。', c: 'g' },
+    { t: '深夜指数 95%：22:50 是博主的黄金写作时间。', c: 'r' },
+    { t: '亲和指数 90%：欢迎在评论区或 GitHub 戳他。', c: 'g' }
+  ];
+  var catLines = [
+    ['r', 'Sunshine. —— 白天和算法、Linux 打交道，晚上和 Hexo、Cloudflare 死磕；'],
+    ['r', '信奉「能白嫖绝不花钱」，副业是收集免费域名和免费 API。'],
+    ['r', '偶尔 emo，偶尔中二，但一直在更新。']
+  ];
+  var cmds = {
+    'help': [
+      ['g', '可用指令:'],
+      ['r', '  help          显示这条帮助'],
+      ['r', '  whoami        看看你是谁'],
+      ['r', '  ls            浏览知识分区'],
+      ['r', '  stat          读取站点统计'],
+      ['r', '  cat profile   查看博主简介'],
+      ['r', '  quote         随机来一句博客金句'],
+      ['r', '  roll          随机鉴定博主状态'],
+      ['r', '  sudo          试试提权'],
+      ['r', '  secret        隐藏指令（嘘）'],
+      ['r', '  clear         清空屏幕']
+    ],
+    'whoami': [['r', 'visitor // 未注册的星际旅人。权限: 只读，但欢迎到处点点。']],
+    'ls': [['r', '算法/   杂谈/   Hexo优化/   linux/   私人の宇宙/   Python/   网站优化/']],
+    'stat': [['r', '文章 28 ｜ 分类 7 ｜ 建站 2024 ｜ 当前状态: 正在折腾']],
+    'cat profile': catLines,
+    'sudo': [
+      ['e', '[sudo] visitor 的密码: ***'],
+      ['e', 'visitor 不在 sudoers 文件中。此事将被报告给博主（也就是让你去 GitHub 点个 Star）。']
+    ],
+    'secret': [['g', '>> 隐藏档案解锁: 博主其实很希望你在评论区留一句「路过」—— 这会让他的好感度 +10。']],
+    '你好': [['r', '你好，旅人。欢迎来到 kuiyr.de。']],
+    'hello': [['r', 'Hello, traveler. Welcome to kuiyr.de.']],
+    'hi': [['r', 'Hi~ 试试输入 help。']]
+  };
+  var run = function (raw) {
+    var cmd = String(raw || '').trim();
+    if (!cmd || !out) return;
+    line('visitor@kuiyr.de:~$ ' + cmd, 'u');
+    var key = cmd.toLowerCase().replace(/\s+/g, ' ');
+    if (key === 'clear') { out.innerHTML = ''; return; }
+    if (key === 'quote') { line(quotes[Math.floor(Math.random() * quotes.length)], 'r'); return; }
+    if (key === 'roll') {
+      var r = rolls[Math.floor(Math.random() * rolls.length)];
+      line(r.t, r.c);
+      return;
+    }
+    if (key === 'cat' || key === 'cat profile.txt') key = 'cat profile';
+    var res = cmds[key];
+    if (res) {
+      for (var i = 0; i < res.length; i++) line(res[i][1], res[i][0]);
+      return;
+    }
+    line('command not found: ' + cmd + '（输入 help 查看可用指令）', 'e');
+  };
+  if (form && input) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      run(input.value);
+      input.value = '';
+      input.focus();
+    });
+  }
+  var chips = root.querySelectorAll('.sf-chip');
+  for (var k = 0; k < chips.length; k++) {
+    (function (btn) {
+      btn.addEventListener('click', function () {
+        run(btn.getAttribute('data-cmd'));
+        if (input) input.focus();
+      });
+    })(chips[k]);
+  }
+
+  /* 好感度扫描 */
+  var scanBtn = document.getElementById('sf-scan-btn');
+  var scanBar = document.getElementById('sf-scan-bar');
+  var scanRes = document.getElementById('sf-scan-res');
+  if (scanBtn && scanBar && scanRes) {
+    scanBtn.addEventListener('click', function () {
+      if (scanBtn.disabled) return;
+      scanBtn.disabled = true;
+      scanBar.style.width = '0%';
+      scanRes.textContent = '正在扫描博主的精神信号...';
+      var score = 60 + Math.floor(Math.random() * 40);
+      var verdicts = [
+        '鉴定结果：靠谱中带着一丝不靠谱，折腾属性拉满。',
+        '鉴定结果：标准的「嘴上摆烂、手上狂肝」型选手。',
+        '鉴定结果：白嫖之王，省钱界的战术大师。',
+        '鉴定结果：深夜哲学家的传人，建议早点睡。',
+        '鉴定结果：技术宅 + 中二病复合体，可放心关注。'
+      ];
+      setTimeout(function () {
+        scanBar.style.width = score + '%';
+        scanRes.innerHTML = '<b>' + score + '%</b> ' + verdicts[Math.floor(Math.random() * verdicts.length)];
+        scanBtn.disabled = false;
+      }, 500);
+    });
+  }
+})();
+</script>
+
+</div></div></main><footer id="footer" style="background-image: url(https://wp.upx8.com/api.php?content=风景);"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;2024 - 2026 By Sunshine.</span></div><div class="footer_custom_text"><font style="font-size:16px"><img style="width:32px;height:32px;margin-bottom:-8px" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://moe.blog/content/uploadfile/Links/icp.gov.moe.png" /><a href="https://icp.gov.moe/" target="_blank"><span style="color:#ff0000">萌</span><span style="color:#ca7900">I</span><span style="color:#48ab18">C</span><span style="color:#2720ac">P</span><span style="color:#9b17ae">备</span> </a><a href="https://icp.gov.moe/?keyword=20240810" target="_blank"> <span style="color:#ff0000">20</span><span style="color:#ca7900">24</span><span style="color:#48ab18">08</span><span style="color:#2720ac">10</span><span style="color:#f40428">号</span></a></font></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="translateLink" type="button" title="简繁转换">繁</button><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="/js/tw_cn.js"></script><script src="https://unpkg.com/@fancyapps/ui/dist/fancybox/fancybox.umd.js"></script><script src="https://unpkg.com/instant.page/instantpage.js" type="module"></script><script src="https://unpkg.com/vanilla-lazyload/dist/lazyload.iife.min.js"></script><script src="https://unpkg.com/node-snackbar/dist/snackbar.min.js"></script><div class="js-pjax"></div><div class="aplayer no-destroy" data-id="8861917529" data-server="tencent" data-type="playlist" data-fixed="true" data-mini="true" data-autoplay="false"> </div><script>(function(){var m=document.getElementById('visitor-globe-mount');if(!m||window.__VISITOR_GLOBE_LOADED__)return;window.VISITOR_GLOBE=Object.assign({mount:'#visitor-globe-mount',height:240},window.VISITOR_GLOBE||{});var s=document.createElement('script');s.src='https://visitor.kuiyr.de/widget/visitor-globe.js';s.async=true;document.head.appendChild(s);})();</script><script src="https://unpkg.com/butterfly-extsrc/dist/activate-power-mode.min.js"></script><script>POWERMODE.colorful = true;
+POWERMODE.shake = true;
+POWERMODE.mobile = false;
+document.body.addEventListener('input', POWERMODE);
+</script><script id="click-show-text" src="https://unpkg.com/butterfly-extsrc/dist/click-show-text.min.js" data-mobile="false" data-text="I,LOVE,YOU" data-fontsize="15px" data-random="true" async="async"></script><link rel="stylesheet" href="https://unpkg.com/aplayer/dist/APlayer.min.css" media="print" onload="this.media='all'"><script src="https://unpkg.com/aplayer/dist/APlayer.min.js"></script><script src="https://unpkg.com/butterfly-extsrc/metingjs/dist/Meting.min.js"></script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script><div id="algolia-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="search-wrap"><div id="algolia-search-input"></div><hr/><div id="algolia-search-results"><div id="algolia-hits"></div><div id="algolia-pagination"></div><div id="algolia-info"><div class="algolia-stats"></div><div class="algolia-poweredBy"></div></div></div></div></div><div id="search-mask"></div><script src="https://unpkg.com/algoliasearch/dist/lite/builds/browser.umd.js"></script><script src="https://unpkg.com/instantsearch.js/dist/instantsearch.production.min.js"></script><script src="/js/search/algolia.js"></script></div></div></body></html>
